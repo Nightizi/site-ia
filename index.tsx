@@ -3,13 +3,10 @@ import { createRoot } from 'react-dom/client';
 import App from './App';
 
 const container = document.getElementById('root');
-if (!container) {
-  throw new Error("Could not find root element to mount to");
-}
+if (!container) throw new Error('Root element not found');
 
-const root = createRoot(container);
-root.render(
+createRoot(container).render(
   <React.StrictMode>
     <App />
-  </React.StrictMode>
+  </React.StrictMode>,
 );
