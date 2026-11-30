@@ -15,6 +15,7 @@ import {
   X,
   Zap,
 } from 'lucide-react';
+import './src/styles.css';
 
 const GITHUB_PROFILE = 'https://github.com/Nightizi';
 
